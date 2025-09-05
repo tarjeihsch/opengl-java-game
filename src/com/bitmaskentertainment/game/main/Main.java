@@ -1,0 +1,15 @@
+package com.bitmaskentertainment.game.main;
+
+import com.bitmaskentertainment.game.core.Engine;
+
+public class Main {
+	public static void main(String[] args) {
+		Engine engine = new Engine();
+		
+		engine.start();
+		
+		engine.update();
+		
+		engine.stop();
+	}
+}

@@ -1,0 +1,23 @@
+# Java class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# Eclipse-specific files
+.classpath
+.project
+.settings/
+
+# Build output directories
+/bin/
+/build/
+/out/
+
+# Mac OS metadata
+.DS_Store
